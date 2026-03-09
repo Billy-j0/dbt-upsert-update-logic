@@ -1,0 +1,34 @@
+WITH silver_data AS (
+    SELECT * FROM {{ ref('int_service_confirmation_joined') }}
+)
+
+SELECT
+    "SERVICE_CONFIRMATION_SK",
+    "SERVICE_CONFIRMATION_HDR_SK",
+    "SOLDTO_SK",
+    "SHIPTO_SK",
+    "BILLTO_SK",
+    "PAYER_SK",
+    "DW_UPDATE_DT",
+    "DW_UPDATE_BY",
+    "ALIGNMENT_SK",
+    "DW_INSERT_DT",
+    "DW_INSERT_BY",
+    "DW_SOURCE_REGION",
+    "DW_SOURCE_SYSTEM",
+    "EQUIPMENT_SK",
+    "HDR_FLAG",
+    "HDR_DISCOUNT",
+    "HDR_LIST_PRICE",
+    "HDR_PRICE_OVERRIDE",
+    "MATERIAL_SK",
+    "REPAIR_HDR_SK",
+    "SERVICE_CONTRACT_HDR_SK",
+    "CONFIRMATION_CREATE_DATE_SK",
+    "EQUIPMENT_PLAN",
+    "DISCOUNT_AMOUNT",
+    "NUMBER_INT",
+    "LIST_PRICE",
+    "PRICE_OVERRIDE"
+    
+FROM silver_data
